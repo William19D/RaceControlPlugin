@@ -1,0 +1,15 @@
+C:\Users\Daniel\Documents\DesparcheApp\AssettoServer\RaceControlPlugin\obj\Release\net9.0\RaceControlPlugin.csproj.AssemblyReference.cache
+C:\Users\Daniel\Documents\DesparcheApp\AssettoServer\RaceControlPlugin\obj\Release\net9.0\RaceControlPlugin.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Daniel\Documents\DesparcheApp\AssettoServer\RaceControlPlugin\obj\Release\net9.0\RaceControlPlugin.AssemblyInfoInputs.cache
+C:\Users\Daniel\Documents\DesparcheApp\AssettoServer\RaceControlPlugin\obj\Release\net9.0\RaceControlPlugin.AssemblyInfo.cs
+C:\Users\Daniel\Documents\DesparcheApp\AssettoServer\RaceControlPlugin\obj\Release\net9.0\RaceControlPlugin.csproj.CoreCompileInputs.cache
+C:\Users\Daniel\Documents\DesparcheApp\AssettoServer\RaceControlPlugin\obj\Release\net9.0\RaceControlPlugin.sourcelink.json
+C:\Users\Daniel\Documents\DesparcheApp\AssettoServer\RaceControlPlugin\bin\Release\net9.0\RaceControlPlugin.deps.json
+C:\Users\Daniel\Documents\DesparcheApp\AssettoServer\RaceControlPlugin\bin\Release\net9.0\RaceControlPlugin.runtimeconfig.json
+C:\Users\Daniel\Documents\DesparcheApp\AssettoServer\RaceControlPlugin\bin\Release\net9.0\RaceControlPlugin.dll
+C:\Users\Daniel\Documents\DesparcheApp\AssettoServer\RaceControlPlugin\bin\Release\net9.0\RaceControlPlugin.pdb
+C:\Users\Daniel\Documents\DesparcheApp\AssettoServer\RaceControlPlugin\obj\Release\net9.0\RaceControlPlugin.dll
+C:\Users\Daniel\Documents\DesparcheApp\AssettoServer\RaceControlPlugin\obj\Release\net9.0\refint\RaceControlPlugin.dll
+C:\Users\Daniel\Documents\DesparcheApp\AssettoServer\RaceControlPlugin\obj\Release\net9.0\RaceControlPlugin.pdb
+C:\Users\Daniel\Documents\DesparcheApp\AssettoServer\RaceControlPlugin\obj\Release\net9.0\RaceControlPlugin.genruntimeconfig.cache
+C:\Users\Daniel\Documents\DesparcheApp\AssettoServer\RaceControlPlugin\obj\Release\net9.0\ref\RaceControlPlugin.dll
